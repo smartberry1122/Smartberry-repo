@@ -1,0 +1,29 @@
+{
+  "name": "gravatar-monorepo",
+  "description": "Welcome to the parent repo for all things Gravatar!",
+  "author": "Automattic Inc.",
+  "license": "GPL-2.0-or-later",
+  "private": true,
+  "workspaces": [
+    "web/packages/*"
+  ],
+  "keywords": [
+    "gravatar",
+    "profile",
+    "hovercards",
+    "ios sdk",
+    "android sdk"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@wordpress/eslint-plugin": "^19.0.0",
+    "@wordpress/scripts": "^30.21.0",
+    "husky": "^9.0.11",
+    "prettier": "npm:wp-prettier@3.0.3"
+  }
+}
